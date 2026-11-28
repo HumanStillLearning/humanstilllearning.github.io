@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Crisis lines and trusted directories to find a licensed psychologist. From Human Still Learning Psychology.">
+<title>Find a Psychologist</title>
+<style>
+/* Layout: one calm reading column; crisis help first, then directories as a list, then how-to-choose, then a note for psychologists. */
+:root{
+  --bg:#f3f6f8; --surface:#ffffff; --ink:#16232e; --muted:#51606c; --line:#d5dee5;
+  --accent:#1f5f8b; --accent-ink:#ffffff; --urgent:#a3362b; --urgent-bg:#fbeeec;
+  --display:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --body:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f171e; --surface:#16212b; --ink:#e6edf2; --muted:#9aabb8; --line:#2a3946;
+  --accent:#6fb3e0; --accent-ink:#0b1219; --urgent:#f19a8f; --urgent-bg:#2a1816; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171e; --surface:#16212b; --ink:#e6edf2; --muted:#9aabb8; --line:#2a3946;
+  --accent:#6fb3e0; --accent-ink:#0b1219; --urgent:#f19a8f; --urgent-bg:#2a1816; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.55}
+.wrap{max-width:680px;margin:0 auto;padding-block:32px 48px;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));
+  display:flex;flex-direction:column;gap:32px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(1.9rem,6vw,2.6rem)}
+h2{font-size:1.3rem}
+p{margin:0}
+.eyebrow{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+header{display:flex;flex-direction:column;gap:10px}
+.lede{color:var(--muted)}
+section{display:flex;flex-direction:column;gap:14px}
+.crisis{background:var(--urgent-bg);border:1px solid var(--urgent);border-radius:10px;padding:18px;gap:12px}
+.crisis h2{color:var(--urgent)}
+.lines{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.lines li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.num{font-family:var(--display);font-weight:700;font-size:1.25rem;font-variant-numeric:tabular-nums;user-select:all}
+.where{color:var(--muted);font-size:.95rem}
+.dir{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.dir li{border-bottom:1px solid var(--line)}
+.dir a{display:flex;flex-direction:column;gap:2px;padding:14px 4px;color:inherit;text-decoration:none}
+.dir a:hover .name,.dir a:focus-visible .name{text-decoration:underline}
+.dir a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.name{font-weight:700;color:var(--accent)}
+.name::after{content:" ↗";font-weight:400}
+.desc{color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+ol.steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
+.pros{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+.mail{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mail code{font-family:var(--body);font-weight:700;user-select:all;word-break:break-all}
+button{font:inherit;font-weight:700;background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+footer{color:var(--muted);font-size:.9rem;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:20px}
+.cbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.cbtn{display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:10px 14px;border-radius:10px;background:var(--urgent);color:#fff;font-weight:700;text-decoration:none;font-size:1.05rem}
+.cbtn small{font-weight:400;font-size:.8rem;opacity:.9}
+.cbtn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.ulink{color:var(--urgent);font-weight:700}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .cbtn{color:#1a0c0a}}
+:root[data-theme="dark"] .cbtn{color:#1a0c0a}
+button{min-height:44px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Human Still Learning Psychology</span>
+    <h1>Find a licensed psychologist</h1>
+    <p class="lede">Our videos explain why people do what they do. If something hit close to home and you want to talk to a professional, these are trusted places to start. We don't get paid for any of these links.</p>
+  </header>
+
+  <section class="crisis" aria-labelledby="now">
+    <h2 id="now">If you might hurt yourself, get help now</h2>
+    <p class="where">In danger right now? Call 911.</p>
+    <div class="cbtns">
+      <a class="cbtn" href="tel:988">Call 988<small>Tap to call</small></a>
+      <a class="cbtn" href="sms:988">Text 988<small>Tap to text</small></a>
+      <a class="cbtn" href="https://988lifeline.org/chat/" target="_blank" rel="noopener">Chat 988<small>Online chat</small></a>
+      <a class="cbtn" href="sms:741741?&amp;body=HOME">Text HOME to 741741<small>Crisis Text Line</small></a>
+    </div>
+    <p class="where">988 is free, confidential and open 24/7 in the US. UK and Ireland: Samaritans <a href="tel:116123" class="ulink">116 123</a>. Other countries: <a href="https://findahelpline.com" target="_blank" rel="noopener" class="ulink">findahelpline.com</a>.</p>
+  </section>
+
+  <section aria-labelledby="find">
+    <h2 id="find">Search for a psychologist or therapist</h2>
+    <ul class="dir">
+      <li><a href="https://locator.apa.org/" target="_blank" rel="noopener">
+        <span class="name">APA Psychologist Locator</span>
+        <span class="desc">Run by the American Psychological Association. Licensed psychologists only. US and Canada.</span></a></li>
+      <li><a href="https://www.psychologytoday.com/us/therapists" target="_blank" rel="noopener">
+        <span class="name">Psychology Today directory</span>
+        <span class="desc">The largest therapist directory. Filter by city, insurance, issue and online sessions.</span></a></li>
+      <li><a href="https://openpathcollective.org/" target="_blank" rel="noopener">
+        <span class="name">Open Path Collective <span class="tag">Lower cost</span></span>
+        <span class="desc">Reduced-fee sessions with licensed therapists for people who need a lower price.</span></a></li>
+      <li><a href="https://www.inclusivetherapists.com/" target="_blank" rel="noopener">
+        <span class="name">Inclusive Therapists</span>
+        <span class="desc">Therapists focused on identity-affirming and culturally responsive care.</span></a></li>
+      <li><a href="https://findtreatment.gov/" target="_blank" rel="noopener">
+        <span class="name">FindTreatment.gov</span>
+        <span class="desc">US government (SAMHSA) search for mental health and substance use care.</span></a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="choose">
+    <h2 id="choose">How to pick one</h2>
+    <ol class="steps">
+      <li>Check the license. Search their name on your state's psychology board website.</li>
+      <li>Ask about price, insurance and online sessions before you book.</li>
+      <li>Many offer a short free call. Use it to see if you feel comfortable.</li>
+      <li>It's normal to try a second person if the first one doesn't fit.</li>
+    </ol>
+  </section>
+
+  <section class="pros" aria-labelledby="pros">
+    <span class="eyebrow">For licensed psychologists</span>
+    <h2 id="pros">Want to be listed here?</h2>
+    <p>Paid listings open soon. How they work:</p>
+    <ul>
+      <li>Marked “Ad”, so readers know it's paid.</li>
+      <li>Listed after the free options, never above them.</li>
+      <li>One flat monthly price. No fee per client.</li>
+      <li>We check your license is active first.</li>
+    </ul>
+    <p>Email us and we'll send details when they open.</p>
+    <div class="mail">
+      <code id="email">humanstilllearning@gmail.com</code>
+      <button id="copy" type="button">Copy email</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>Our videos are education, not therapy or diagnosis. We are not psychologists and can't give personal advice.</p>
+    <p>Listings marked “Ad”, when added, are paid advertisements. We do not recommend, endorse or refer to any provider. Always check a provider's license with your state board yourself.</p>
+    <p>This page collects no information about you.</p>
+  </footer>
+</div>
+
+<script>
+document.getElementById('copy').addEventListener('click', function(){
+  var b=this, t=document.getElementById('email').textContent;
+  function done(msg){b.textContent=msg;setTimeout(function(){b.textContent='Copy email'},1800)}
+  try{
+    navigator.clipboard.writeText(t).then(function(){done('Copied')},function(){sel()});
+  }catch(e){sel()}
+  function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('email'));
+    var s=getSelection();s.removeAllRanges();s.addRange(r);done('Selected, press copy')}
+});
+</script>
+</body>
+</html>
